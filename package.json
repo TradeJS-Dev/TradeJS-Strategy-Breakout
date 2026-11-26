@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/strategy-breakout",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "description": "Breakout looks for price to move past recent support or resistance.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
