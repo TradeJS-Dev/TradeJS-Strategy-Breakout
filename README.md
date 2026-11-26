@@ -1,6 +1,10 @@
 # @tradejs/strategy-breakout
 
-TradeJS strategy plugin providing `Breakout`.
+Breakout looks for price to move past recent support or resistance. It checks
+several conditions before signaling, and the checks can differ for upward and
+downward breaks.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/breakout).
 
 ## Strategy overview
 

@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-breakout",
   "version": "3.0.4",
-  "description": "Rolling support and resistance breakout strategy with confirmation or retest entries and multi-factor scoring for TradeJS.",
+  "description": "Breakout looks for price to move past recent support or resistance.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {
